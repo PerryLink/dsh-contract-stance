@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-stance-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-contract-stance-flow-v5-light.svg" width="100%" alt="Estructura: a la izquierda, una página de registro de solo lectura (encabezado y seis campos; el del texto de la cláusula está vacío); a la derecha, las siete reglas anotadas con el campo que leen, su tipo de comprobación y su resultado; abajo, los canales issues[] y skipped[] confluyen en markdown + reportJson">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-light.svg" width="100%" alt="Estructura: a la izquierda, una página de registro de solo lectura (encabezado y seis campos; el del texto de la cláusula está vacío); a la derecha, las siete reglas anotadas con el campo que leen, su tipo de comprobación y su resultado; abajo, los canales issues[] y skipped[] confluyen en markdown + reportJson">
 </picture>
 
 # dsh-contract-stance
@@ -74,9 +74,9 @@ El plugin registra una única herramienta, `contract_stance`. El material es JSO
 
    También se admite material en línea: `{"material": "contractName: …\nrows:\n  - …"}`. El resultado incluye `summary`, `issueCount`, `skippedCount`, `markdown` y `reportJson`.
 
-![Salida del ejemplo: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](docs/assets/quickstart.png)
+![Salida del ejemplo: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/quickstart.png)
 
-![Salida del ejemplo: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](docs/assets/dsh-contract-stance-demo.gif)
+![Salida del ejemplo: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 

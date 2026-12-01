@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-stance-hero-en-dark.webp">
-  <img src="docs/assets/dsh-contract-stance-hero-en-light.webp" width="100%" alt="dsh-contract-stance: one page of a clause-stance register; clause 8.2 has an empty clause-text cell, CS-001 points at row 1 / text, and the report is warn 1 with 2 skipped">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-hero-en-light.webp" width="100%" alt="dsh-contract-stance: one page of a clause-stance register; clause 8.2 has an empty clause-text cell, CS-001 points at row 1 / text, and the report is warn 1 with 2 skipped">
 </picture>
 
 # dsh-contract-stance
@@ -45,8 +45,8 @@ dsh plugin --profile <name> add dsh-contract-stance
 The plugin registers a single tool, `contract_stance`. Material is JSON or YAML, passed as either `file` or `material`.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-stance-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-contract-stance-flow-v5-light.svg" width="100%" alt="Structure: on the left, one read-only register page (header plus six fields, the clause-text field empty); on the right, the seven rules annotated with the field they read, their check kind and their outcome; below, the two channels issues[] and skipped[] merge into markdown + reportJson, and skipped must not be read as no problem">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-light.svg" width="100%" alt="Structure: on the left, one read-only register page (header plus six fields, the clause-text field empty); on the right, the seven rules annotated with the field they read, their check kind and their outcome; below, the two channels issues[] and skipped[] merge into markdown + reportJson, and skipped must not be read as no problem">
 </picture>
 
 ## Three-step setup
@@ -81,9 +81,9 @@ The plugin registers a single tool, `contract_stance`. Material is JSON or YAML,
 
    Inline material also works: `{"material": "contractName: …\nrows:\n  - …"}`. The result carries `summary`, `issueCount`, `skippedCount`, `markdown`, and `reportJson`.
 
-![Quickstart output: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](docs/assets/quickstart.png)
+![Quickstart output: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/quickstart.png)
 
-![Quickstart output: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](docs/assets/dsh-contract-stance-demo.gif)
+![Quickstart output: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 

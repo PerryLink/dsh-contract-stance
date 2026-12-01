@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-stance-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-contract-stance-hero-zh-light.webp" width="100%" alt="dsh-contract-stance：一页合同条款立场台账，第 8.2 条的条款原文栏为空，CS-001 指向「第 1 行 · 条款原文」，报告 warn 1 条、skipped 2 条">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-hero-zh-light.webp" width="100%" alt="dsh-contract-stance：一页合同条款立场台账，第 8.2 条的条款原文栏为空，CS-001 指向「第 1 行 · 条款原文」，报告 warn 1 条、skipped 2 条">
 </picture>
 
 # dsh-contract-stance
@@ -45,8 +45,8 @@ dsh plugin --profile <name> add dsh-contract-stance
 插件注册单一工具 `contract_stance`，材料用 JSON 或 YAML，`file` 与 `material` 二选一。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-stance-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-contract-stance-flow-v5-light.svg" width="100%" alt="结构图：左侧是一页只读台账（表头 + 六个栏位，条款原文栏为空）；右侧边注是七条规则的「所读栏位 · 检查类型 · 结果」；底部 issues[] 与 skipped[] 两条通道汇入 markdown + reportJson，且 skipped 不得读作「没有问题」">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-light.svg" width="100%" alt="结构图：左侧是一页只读台账（表头 + 六个栏位，条款原文栏为空）；右侧边注是七条规则的「所读栏位 · 检查类型 · 结果」；底部 issues[] 与 skipped[] 两条通道汇入 markdown + reportJson，且 skipped 不得读作「没有问题」">
 </picture>
 
 ## 三步上手
@@ -81,9 +81,9 @@ dsh plugin --profile <name> add dsh-contract-stance
 
    工具也接受内联材料：`{"material": "contractName: …\nrows:\n  - …"}`。输出含 `summary`、`issueCount`、`skippedCount`、`markdown` 与 `reportJson`。
 
-![快速试跑输出：contract_stance: 1 issue(s) — error 0, warn 1, info 0，skipped: 2](docs/assets/quickstart.png)
+![快速试跑输出：contract_stance: 1 issue(s) — error 0, warn 1, info 0，skipped: 2](https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/quickstart.png)
 
-![快速试跑输出：contract_stance: 1 issue(s) — error 0, warn 1, info 0，skipped: 2](docs/assets/dsh-contract-stance-demo.gif)
+![快速试跑输出：contract_stance: 1 issue(s) — error 0, warn 1, info 0，skipped: 2](https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 

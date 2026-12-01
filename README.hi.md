@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-stance-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-contract-stance-flow-v5-light.svg" width="100%" alt="संरचना: बाईं ओर एक केवल-पढ़ने योग्य रजिस्टर पृष्ठ (हेडर और छह फ़ील्ड; धारा-पाठ वाला फ़ील्ड खाली है); दाईं ओर सात नियम, हर नियम के साथ वह फ़ील्ड जो वह पढ़ता है, जाँच-प्रकार और परिणाम; नीचे issues[] और skipped[] दोनों मार्ग markdown + reportJson में मिलते हैं">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-light.svg" width="100%" alt="संरचना: बाईं ओर एक केवल-पढ़ने योग्य रजिस्टर पृष्ठ (हेडर और छह फ़ील्ड; धारा-पाठ वाला फ़ील्ड खाली है); दाईं ओर सात नियम, हर नियम के साथ वह फ़ील्ड जो वह पढ़ता है, जाँच-प्रकार और परिणाम; नीचे issues[] और skipped[] दोनों मार्ग markdown + reportJson में मिलते हैं">
 </picture>
 
 # dsh-contract-stance
@@ -74,9 +74,9 @@ dsh plugin --profile <name> add dsh-contract-stance
 
    इनलाइन सामग्री भी मान्य है: `{"material": "contractName: …\nrows:\n  - …"}`। परिणाम में `summary`, `issueCount`, `skippedCount`, `markdown` और `reportJson` होते हैं।
 
-![नमूना आउटपुट: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](docs/assets/quickstart.png)
+![नमूना आउटपुट: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/quickstart.png)
 
-![नमूना आउटपुट: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](docs/assets/dsh-contract-stance-demo.gif)
+![नमूना आउटपुट: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

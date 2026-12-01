@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-contract-stance-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-contract-stance-flow-v5-light.svg" width="100%" alt="Estrutura: à esquerda, uma página de registo só de leitura (cabeçalho e seis campos; o do texto da cláusula está vazio); à direita, as sete regras anotadas com o campo que leem, o tipo de verificação e o resultado; abaixo, os canais issues[] e skipped[] convergem em markdown + reportJson">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-light.svg" width="100%" alt="Estrutura: à esquerda, uma página de registo só de leitura (cabeçalho e seis campos; o do texto da cláusula está vazio); à direita, as sete regras anotadas com o campo que leem, o tipo de verificação e o resultado; abaixo, os canais issues[] e skipped[] convergem em markdown + reportJson">
 </picture>
 
 # dsh-contract-stance
@@ -74,9 +74,9 @@ O plugin regista uma única ferramenta, `contract_stance`. O material é JSON ou
 
    Material em linha também é aceite: `{"material": "contractName: …\nrows:\n  - …"}`. O resultado inclui `summary`, `issueCount`, `skippedCount`, `markdown` e `reportJson`.
 
-![Saída do exemplo: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](docs/assets/quickstart.png)
+![Saída do exemplo: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/quickstart.png)
 
-![Saída do exemplo: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](docs/assets/dsh-contract-stance-demo.gif)
+![Saída do exemplo: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
 

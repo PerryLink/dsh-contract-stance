@@ -11,8 +11,6 @@
 
 Un verificador del lado del host para abogados internos y responsables de contratos: lee un registro de posturas (cabecera del contrato más una fila por cláusula) y enumera qué falta y dónde, guiado por un paquete de reglas cuyas citas son literales — nunca modifica el material ni dictamina sobre el cumplimiento.
 
-Última verificación: DeepSeek Harness.
-
 Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Instalación](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)

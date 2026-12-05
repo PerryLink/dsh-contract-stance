@@ -7,13 +7,13 @@
 
 # dsh-contract-stance
 
-Current version `0.2.14`.
+Current version `0.2.15`.
 
 **Turn the gaps and contradictions in a contract clause-stance register into a line-by-line fix list before negotiation.**
 
 A host-side checker for in-house counsel and contract managers: it reads a stance register (contract header plus one row per clause) and lists what is missing and where, guided by a rule pack whose citations are quoted verbatim — it never edits the material and never pronounces on compliance.
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 

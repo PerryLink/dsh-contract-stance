@@ -46,7 +46,8 @@
   "dsh": {
     "manifestVersion": 1,
     "bundle": {
-      "patch": "./cordis.patch.yml"
+      "patch": "./cordis.patch.yml",
+      "listedByDefault": false
     },
     "demo": {
       "sample": "samples/quickstart/input/CS-001-unsafe.json",

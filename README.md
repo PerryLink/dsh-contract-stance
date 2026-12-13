@@ -3,13 +3,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-hero-zh-light.webp" width="100%" alt="dsh-contract-stance：一页合同条款立场台账，第 8.2 条的条款原文栏为空，CS-001 指向「第 1 行 · 条款原文」，报告 warn 1 条、skipped 2 条">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-tool-card-2026-12-13.png" width="100%" alt="dsh-contract-stance 真实工具结果卡片：DeepSeek Harness Web UI 中 contract_stance 工具调用展开后的输入参数与真实输出">
 </picture>
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：DeepSeek Harness Web UI 对 <code>contract_stance</code> 工具结果的真实渲染——会话由本插件的真实工具输出构造为 fixture，再由宿主读取与渲染，不是示意图。</sub>
 
 # dsh-contract-stance
 
-当前版本 `0.2.19`。
+当前版本 `0.2.20`。
 
 **把合同条款立场台账的缺项与自相矛盾，在谈判前变成一份可逐条指认的清单。**
 
@@ -324,7 +325,7 @@ pnpm pack
 
 `node ../scripts/sync-shared.mjs dsh-contract-stance` 把 `../_shared` 的共享件同步进 `src/shared/`；每次改动共享件后都要重跑。插件是**数据驱动**的：`src/model.ts` 声明表结构与列别名，共享包提供读取与检查引擎，规则库声明每一条检查。
 
-README 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow 出 hero，手写 SVG 出结构图），输出 `docs/assets/dsh-contract-stance-hero-{zh,en}-{light,dark}.webp` 与 `docs/assets/dsh-contract-stance-flow-v5-{light,dark}.svg`；可重复执行，结构图内只含命令与配置键 token，五语共用。
+README 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow 出 hero，手写 SVG 出结构图），输出 `docs/assets/dsh-contract-stance-hero-{zh,en}-{light,dark}.webp` 与 `docs/assets/dsh-contract-stance-flow-v5-{light,dark}.svg`；可重复执行，结构图内只含命令与配置键 token，五语共用。hero 已换成真实工具结果卡片截图 `docs/assets/dsh-contract-stance-tool-card-2026-12-13.png`（DSH dsh-v0.3.0-rc.1 Web UI 对真实工具输出的渲染）；程序化生成的旧 hero 横幅、流程图与演示图仍保留在 `docs/assets/` 供外链。
 
 Topics：`deepseek-harness`, `dsh`, `dsh-plugin`, `cordis`, `contract`, `stance`
 

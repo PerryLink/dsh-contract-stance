@@ -1,6 +1,12 @@
 <div align="center">
 
 <picture>
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-tool-card-2026-12-13.png" width="100%" alt="dsh-contract-stance cartão real de resultado de ferramenta: a chamada contract_stance expandida na interface web do DeepSeek Harness, com os argumentos de entrada e a saída real">
+</picture>
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): a interface web do DeepSeek Harness exibindo o resultado real da ferramenta <code>contract_stance</code>; a sessão é um fixture criado a partir da saída genuína deste plugin e carregado pelo host, não uma maquete.</sub>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-dark.svg">
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-light.svg" width="100%" alt="Estrutura: à esquerda, uma página de registo só de leitura (cabeçalho e seis campos; o do texto da cláusula está vazio); à direita, as sete regras anotadas com o campo que leem, o tipo de verificação e o resultado; abaixo, os canais issues[] e skipped[] convergem em markdown + reportJson">
 </picture>
@@ -322,7 +328,7 @@ pnpm pack
 
 `node ../scripts/sync-shared.mjs dsh-contract-stance` copia o kit partilhado de `../_shared` para `src/shared/`; volte a executá-lo após cada alteração partilhada. O plugin é **guiado por dados**: `src/model.ts` declara a forma da tabela e os alias de coluna, o kit partilhado fornece o leitor e o motor de verificação, e o pacote de regras declara cada verificação.
 
-As imagens do README são geradas por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow para o cabeçalho, SVG escrito à mão para a estrutura) em `docs/assets/dsh-contract-stance-hero-{zh,en}-{light,dark}.webp` e `docs/assets/dsh-contract-stance-flow-v5-{light,dark}.svg`; o script pode ser executado novamente e os diagramas contêm apenas tokens de comandos e chaves de configuração, partilhados pelos cinco idiomas.
+As imagens do README são geradas por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow para o cabeçalho, SVG escrito à mão para a estrutura) em `docs/assets/dsh-contract-stance-hero-{zh,en}-{light,dark}.webp` e `docs/assets/dsh-contract-stance-flow-v5-{light,dark}.svg`; o script pode ser executado novamente e os diagramas contêm apenas tokens de comandos e chaves de configuração, partilhados pelos cinco idiomas. O hero do README agora é uma captura real do cartão de resultado da ferramenta, `docs/assets/dsh-contract-stance-tool-card-2026-12-13.png`, obtida com Playwright a partir da interface web do DSH dsh-v0.3.0-rc.1 renderizando uma sessão fixture criada com a saída real da ferramenta (2026-12-13); as antigas capas, os diagramas de fluxo e as demos gerados por programa continuam em `docs/assets/` para links externos.
 
 Topics: `deepseek-harness`, `dsh`, `dsh-plugin`, `cordis`, `contract`, `stance`
 

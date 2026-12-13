@@ -1,6 +1,12 @@
 <div align="center">
 
 <picture>
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-tool-card-2026-12-13.png" width="100%" alt="dsh-contract-stance वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में contract_stance कॉल का विस्तारित रूप, इनपुट आर्ग्युमेंट और वास्तविक आउटपुट">
+</picture>
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): DeepSeek Harness Web UI में <code>contract_stance</code> टूल-परिणाम का वास्तविक रेंडर — सत्र इस प्लगइन के असली टूल-आउटपुट से बने fixture से बनाया गया है और होस्ट द्वारा पढ़ा गया है, यह मॉकअप नहीं है।</sub>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-dark.svg">
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-flow-v5-light.svg" width="100%" alt="संरचना: बाईं ओर एक केवल-पढ़ने योग्य रजिस्टर पृष्ठ (हेडर और छह फ़ील्ड; धारा-पाठ वाला फ़ील्ड खाली है); दाईं ओर सात नियम, हर नियम के साथ वह फ़ील्ड जो वह पढ़ता है, जाँच-प्रकार और परिणाम; नीचे issues[] और skipped[] दोनों मार्ग markdown + reportJson में मिलते हैं">
 </picture>
@@ -322,7 +328,7 @@ pnpm pack
 
 `node ../scripts/sync-shared.mjs dsh-contract-stance` साझा किट `../_shared` से `src/shared/` में कॉपी करता है; हर साझा बदलाव के बाद इसे दोबारा चलाएँ। प्लगइन **डेटा-संचालित** है: `src/model.ts` तालिका का आकार और स्तंभ alias घोषित करता है, साझा किट पाठक और जाँच-इंजन देता है, और नियम-पैक हर जाँच घोषित करता है।
 
-README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (हेडर के लिए Pillow, संरचना के लिए हाथ से लिखा SVG) से `docs/assets/dsh-contract-stance-hero-{zh,en}-{light,dark}.webp` और `docs/assets/dsh-contract-stance-flow-v5-{light,dark}.svg` में बनती हैं; स्क्रिप्ट दोबारा चलाई जा सकती है और आरेखों में केवल कमांड और कॉन्फ़िगरेशन-कुंजी tokens हैं, जो पाँचों भाषाओं में साझा हैं।
+README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (हेडर के लिए Pillow, संरचना के लिए हाथ से लिखा SVG) से `docs/assets/dsh-contract-stance-hero-{zh,en}-{light,dark}.webp` और `docs/assets/dsh-contract-stance-flow-v5-{light,dark}.svg` में बनती हैं; स्क्रिप्ट दोबारा चलाई जा सकती है और आरेखों में केवल कमांड और कॉन्फ़िगरेशन-कुंजी tokens हैं, जो पाँचों भाषाओं में साझा हैं। README का hero अब वास्तविक टूल-परिणाम कार्ड स्क्रीनशॉट है — `docs/assets/dsh-contract-stance-tool-card-2026-12-13.png`, जिसे DSH dsh-v0.3.0-rc.1 Web UI द्वारा टूल के असली आउटपुट से बने fixture सत्र को रेंडर करते हुए Playwright से लिया गया (2026-12-13); प्रोग्रामेटिक रूप से बनाए पुराने hero बैनर, फ़्लो आरेख और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 Topics: `deepseek-harness`, `dsh`, `dsh-plugin`, `cordis`, `contract`, `stance`
 

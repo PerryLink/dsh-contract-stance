@@ -9,7 +9,7 @@
 
 # dsh-contract-stance
 
-当前版本 `0.2.18`。
+当前版本 `0.2.19`。
 
 **把合同条款立场台账的缺项与自相矛盾，在谈判前变成一份可逐条指认的清单。**
 
@@ -87,7 +87,7 @@ dsh plugin --profile <name> add dsh-contract-stance
 
 ![快速试跑输出：contract_stance: 1 issue(s) — error 0, warn 1, info 0，skipped: 2](https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 **卸载**：`dsh plugin --profile <name> remove dsh-contract-stance`（或从 profile patch 删掉该行）。
 

@@ -7,7 +7,7 @@
 
 # dsh-contract-stance
 
-Current version `0.2.18`.
+Current version `0.2.19`.
 
 **Turn the gaps and contradictions in a contract clause-stance register into a line-by-line fix list before negotiation.**
 
@@ -85,7 +85,7 @@ The plugin registers a single tool, `contract_stance`. Material is JSON or YAML,
 
 ![Quickstart output: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 **Uninstall**: `dsh plugin --profile <name> remove dsh-contract-stance` (or remove the row from the profile patch).
 

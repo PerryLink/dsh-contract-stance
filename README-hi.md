@@ -78,7 +78,7 @@ dsh plugin --profile <name> add dsh-contract-stance
 
 ![नमूना आउटपुट: contract_stance: 1 issue(s) — error 0, warn 1, info 0, skipped: 2](https://raw.githubusercontent.com/PerryLink/dsh-contract-stance/main/docs/assets/dsh-contract-stance-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 **अनइंस्टॉल**: `dsh plugin --profile <name> remove dsh-contract-stance` (या प्रोफ़ाइल पैच से वह पंक्ति हटा दें)।
 

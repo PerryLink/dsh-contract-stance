@@ -13,6 +13,8 @@
 
 # dsh-contract-stance
 
+Versão atual `0.2.20`.
+
 **Transforme as lacunas e contradições de um registo de posições sobre cláusulas numa lista de correções linha a linha, antes de negociar.**
 
 Um verificador do lado do host para juristas internos e gestores de contratos: lê um registo de posições (cabeçalho do contrato mais uma linha por cláusula) e enumera o que falta e onde, guiado por um pacote de regras cujas citações são literais — nunca altera o material nem emite juízos sobre conformidade.

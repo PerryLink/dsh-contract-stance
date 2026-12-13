@@ -13,6 +13,8 @@
 
 # dsh-contract-stance
 
+Versión actual `0.2.20`.
+
 **Convierte las lagunas y contradicciones de un registro de posturas sobre cláusulas en una lista de correcciones línea por línea, antes de negociar.**
 
 Un verificador del lado del host para abogados internos y responsables de contratos: lee un registro de posturas (cabecera del contrato más una fila por cláusula) y enumera qué falta y dónde, guiado por un paquete de reglas cuyas citas son literales — nunca modifica el material ni dictamina sobre el cumplimiento.

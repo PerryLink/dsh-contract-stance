@@ -140,6 +140,8 @@ Output:
 
 *Observed from `tests/fixtures/CS-001/CS-001-unsafe.json`, `tests/fixtures/CS-001/cases.json`, `rules/contract-stance.yaml`, `tests/index.test.ts`.*
 
+- **Reports include parser warnings** — the tool output also carries a `warnings` field (in both the ReportView and `reportJson`) collecting non-fatal notes from reading the material (unknown columns, unparseable timestamps, missing fields, and so on); it is an empty array when there are none.
+
 ## Rules & basis
 
 | Document | Number | Cited by rules |
@@ -280,7 +282,7 @@ Both value lists ship empty. `CS-002` accepts a stance only from the list config
 <summary>Troubleshooting</summary>
 
 - **The plugin installs but the tool never appears**: check that `main` resolves to `lib/index.mjs` and that `pnpm run build` produced it; a wrong `main` makes the loader skip the entry silently.
-- **`dsh plugin add` refuses the package as incompatible**: the peer range covers `0.1.x` and `0.2.x`, and `engines.dsh` is `>=0.2.1-0 <0.3.0`; outside it, grant an explicit exemption: `dsh plugin --profile <name> allow-version <pkg@version> --dsh-version <runtime> --accept-risk`.
+- **`dsh plugin add` refuses the package as incompatible**: the peer range covers `0.1.x` and `0.2.x`, and `engines.dsh` is `>=0.2.1-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0`; outside it, grant an explicit exemption: `dsh plugin --profile <name> allow-version <pkg@version> --dsh-version <runtime> --accept-risk`.
 - **A rule did not run**: read the `skipped` array — it names the rule id and the reason.
 - **`check` reports `manifest-peers` as failed**: the static checker compares against a hard-coded peer range that predates the 0.2 line; install-time peer compatibility is decided by the runtime. This is a known upstream issue in `dsh-plugin-dev`.
 - **Timestamps look shifted**: all arithmetic is wall-clock arithmetic on the input strings; no time-zone conversion is performed.
@@ -299,7 +301,7 @@ Both value lists ship empty. `CS-002` accepts a stance only from the list config
 
 | Surface | Status |
 |---|---|
-| Harness | Peer range `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verified to accept both `0.2.0-rc.2` and `0.2.1-rc.2`. `engines.dsh` is declared as `>=0.2.1-0 <0.3.0` and is enforced by the host since 0.2.1 |
+| Harness | Peer range `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verified to accept both `0.2.0-rc.2` and `0.2.1-rc.2`. `engines.dsh` is declared as `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` and is enforced by the host since 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Platforms | All (plain ESM; no native code, no network, no model call) |
 | Tool mode | Works in `native` and `ptc`; for a full directory use `ptc` |

@@ -140,6 +140,8 @@ Salida:
 
 *Observado en `tests/fixtures/CS-001/CS-001-unsafe.json`, `tests/fixtures/CS-001/cases.json`, `rules/contract-stance.yaml`, `tests/index.test.ts`.*
 
+- **Los informes incluyen avisos de lectura** — la salida de la herramienta también trae un campo `warnings` (en la vista y en `reportJson`) con avisos no fatales al leer el material (columnas desconocidas, fechas y horas ilegibles, campos ausentes, etc.); es un arreglo vacío si no hay ninguno.
+
 ## Reglas y base
 
 | Documento | Número | Reglas que lo citan |
@@ -280,7 +282,7 @@ Porque las dos listas de valores vienen vacías de fábrica. `CS-002` solo acept
 <summary>Resolución de problemas</summary>
 
 - **El plugin se instala pero la herramienta no aparece**: compruebe que `main` resuelve a `lib/index.mjs` y que `pnpm run build` lo generó; un `main` incorrecto hace que el cargador omita la entrada en silencio.
-- **`dsh plugin add` rechaza el paquete por incompatibilidad**: el rango de peers cubre `0.1.x` y `0.2.x`, y `engines.dsh` es `>=0.2.1-0 <0.3.0`; fuera de él, conceda una exención explícita: `dsh plugin --profile <name> allow-version <pkg@version> --dsh-version <runtime> --accept-risk`.
+- **`dsh plugin add` rechaza el paquete por incompatibilidad**: el rango de peers cubre `0.1.x` y `0.2.x`, y `engines.dsh` es `>=0.2.1-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0`; fuera de él, conceda una exención explícita: `dsh plugin --profile <name> allow-version <pkg@version> --dsh-version <runtime> --accept-risk`.
 - **Una regla no se ejecutó**: lea el arreglo `skipped`; indica el id de la regla y el motivo.
 - **`check` informa `manifest-peers` como fallo**: el verificador estático compara con un rango de peers codificado anterior a la línea 0.2; la compatibilidad de instalación la decide el runtime. Es un problema conocido de `dsh-plugin-dev`.
 - **Las horas parecen desplazadas**: toda la aritmética es de hora local sobre las cadenas de entrada; no se convierte la zona horaria.
@@ -299,7 +301,7 @@ Porque las dos listas de valores vienen vacías de fábrica. `CS-002` solo acept
 
 | Superficie | Estado |
 |---|---|
-| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.3.0` y el host lo aplica desde 0.2.1 |
+| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` y el host lo aplica desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sin código nativo, sin red, sin llamada al modelo) |
 | Modo de herramienta | Funciona en `native` y `ptc`; para un directorio completo use `ptc` |

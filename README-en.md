@@ -8,7 +8,7 @@
 
 # dsh-contract-stance
 
-Current version `0.2.22`.
+Current version `0.2.23`.
 
 **Turn the gaps and contradictions in a contract clause-stance register into a line-by-line fix list before negotiation.**
 

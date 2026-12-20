@@ -13,7 +13,7 @@
 
 # dsh-contract-stance
 
-Versão atual `0.2.22`.
+Versão atual `0.2.23`.
 
 **Transforme as lacunas e contradições de um registo de posições sobre cláusulas numa lista de correções linha a linha, antes de negociar.**
 

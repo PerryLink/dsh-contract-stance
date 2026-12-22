@@ -1,6 +1,6 @@
 {
   "name": "dsh-contract-stance",
-  "version": "0.2.24",
+  "version": "0.2.25",
   "description": "合同条款立场台账核对插件：按立场、风险等级与退让底线逐条核对台账自洽并标注复核差异。",
   "type": "module",
   "main": "lib/index.mjs",

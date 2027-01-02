@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Contract stance check",
-    "description": "Turn the gaps and contradictions in a contract clause-stance register into a line-by-line fix list before negotiation."
+    "description": "Turn the gaps and contradictions in a contract clause-stance register into a line-by-line fix list before negotiation.",
+    "detail": "docs/MARKET-en.md"
   }
 }

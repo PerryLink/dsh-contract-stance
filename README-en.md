@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
 
-[中文](README.md)
+[简体中文](README.md) · [繁體中文](README-zh-TW.md) · [English](README-en.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 
 > **Deprecated (2026-12-06)**: This plugin is deprecated and hidden from default bundle listings (`dsh.bundle.listedByDefault: false`). Kept for legacy compatibility only; new users should migrate to **[dsh-legal-clause](https://github.com/PerryLink/dsh-legal-clause)**.
 
@@ -79,7 +79,7 @@ Works out of the box with `rules/contract-stance.yaml`. Override `rulesFile`, `d
 ## Compatibility
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node.js `>=24.9.0 <25 || >=26.13.1` · Offline read-only rule checker
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` (adapted for `0.4.1-alpha.1` PTC default mode) · Node.js `^24.22.3 || >=26.13.1` · Offline read-only rule checker
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
